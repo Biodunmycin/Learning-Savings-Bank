@@ -40,13 +40,6 @@ class BankAccount:
 			print("incorrect password")	
 			return false
 
-
-
-
-
-
-
-
 	#method to deposit funds
 	def deposit(self, amount: float):
 		#check for positive number 
